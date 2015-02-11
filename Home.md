@@ -18,6 +18,8 @@ One thing to be aware of is that Esper Processor runs in a single thread and all
 
 ![screenshot](./wiki/images/esperpipelinewithloadbalancer.jpg)
 
+Esper Processor has implementations for custom aggregate functions which are extensions to that provided by esper for computing topN, distinct count and percentiles. These have been implemented using approximate algorithms. If you use these functions you are trading off a little bit of accuracy for performance. These aggregates consume very minimal memory compared to doing it the standard way. We recommend that you use these functions for use cases that require these aggregate functions.
+
 # Monitoring
  Esper Processor like every other Jetstream Component exposes it's stats through a REST interface. You can watch all counters showing count of events flowing through the processor. You can also watch the avg processing time along with the queue depth. Raw events along with errors are also shown in the monitoring page.
 
