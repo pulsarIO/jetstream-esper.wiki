@@ -26,3 +26,5 @@ Distinct Count implementation uses HyperLogLog algorithm and is extremely effici
    @OutputTo()
    select percentile(0.95, item) as 95th percentile;
 ```
+
+The value passed as the second argument to this function must be of type Double - if not you will see the engine through an exception. 
