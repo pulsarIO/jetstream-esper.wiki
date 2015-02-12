@@ -23,6 +23,8 @@ Esper Processor has implementations for [custom aggregate functions](../wiki/Cus
 # Monitoring
  Esper Processor like every other Jetstream Component exposes it's stats through a REST interface. You can watch all counters showing count of events flowing through the processor. You can also watch the avg processing time along with the queue depth. Raw events along with errors are also shown in the monitoring page.
 
+*[Pulsar Real Time Analytics](https://github.com/pulsarIO/realtime-analytics/wiki) uses Esper Processor heavily. It is best to see how the pipeline applications are built by looking at the [PulsarIO Metrics Calculator application wiring](https://github.com/pulsarIO/realtime-analytics/tree/master/metriccalculator/buildsrc/JetstreamConf). 
+
 # Contributors
 
 * Sharad Murthy
