@@ -79,7 +79,7 @@ When EPL statements use fields in the events, the event and the fields being acc
 ## Specifying EPL
 
 ```xml
-<bean id="JoiningEPL" class="com.ebay.jetstream.event.processor.esper.EPL">
+<bean id="EPL" class="com.ebay.jetstream.event.processor.esper.EPL">
      <property name="statementBlock">
       <value>
         <![CDATA[ 
